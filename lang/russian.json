@@ -648,7 +648,7 @@
     "systemUpdateProgress": "Пожалуйста, подожди и не закрывай окно во время обновления...",
     "systemUpdateSuccess": "Automad успешно обновлён!",
     "systemUpdateSuccessReload": "Перезагрузить",
-    "systemUpdateTo": "Обновление до версии",
+    "systemUpdateTo": "Обновить до",
     "systemUpdateTooltip": "Доступно обновление системы",
     "systemUsers": "Пользователи",
     "systemUsersCardInfo": "Редактируй информацию о своем профиле, меняй пароль или приглашай других пользователей.",
